@@ -24,6 +24,7 @@ I like having the *Add "Open Folder as Project"* and *Create Associations* optio
 
 ![image](https://user-images.githubusercontent.com/103992975/164212344-29e51404-6492-414a-9c44-3e79b5fa5940.png)
 
+
 ![image](https://user-images.githubusercontent.com/103992975/164199187-7ca4b3be-fedb-4060-b402-f31d277f294a.png)
 
 
