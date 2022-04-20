@@ -2,13 +2,16 @@
 
 Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
 
+*Note: do no worry about the version of python that you currently have installed on your PC.*\
+*Each conda environment will have it's own python installation and will not interact with the system python installation.*
+
 1. Download the latest version for your platform (should be python 3.9)
 2. Run the installer...
 3. If you are installing on your own PC you can select the *All Users* option
 
 ![image](https://user-images.githubusercontent.com/103992975/164035198-7dc2a4bf-5c0b-4e4e-98f3-0371909a6e1d.png)
 
-4. Do not select the options to add conda stuff to your path since that can mess with existing things.
+4. Uncheck the options to add conda stuff to your path since that can mess with existing things.
 
 ![image](https://user-images.githubusercontent.com/103992975/164034766-090fea4e-0ba4-41f7-8c17-e2758bc2d0f1.png)
 
