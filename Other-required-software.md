@@ -2,9 +2,12 @@
 1. Go to the git [downloads](https://git-scm.com/downloads) page
 2. Download the latest version for your platform
 3. Run the installer. Leaving all the default settings should be fine
-4. Test if git was installed successfully by opening a new *Git Bash* window and typing the `git` command. You should see something like this:
+4. Test if git was installed successfully by opening a new *Git Bash* window
 
 ![image](https://user-images.githubusercontent.com/103992975/164196066-cc606f91-810e-4d41-ac1e-42cde5cb0d90.png)
+
+5. Type the `git` command in the *Git Bash* window. You should see something like this:
+
 ![image](https://user-images.githubusercontent.com/103992975/164196163-1d454376-0358-4740-9fe8-70d26715c4aa.png)
 
 # PyCharm community edition
