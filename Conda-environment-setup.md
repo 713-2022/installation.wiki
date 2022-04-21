@@ -1,3 +1,12 @@
+<details>
+<summary>
+<strong>A note for mac users...</strong>
+</summary>
+
+Conda seems to work a bit differently on mac, so everywhere that I mention using the *Anaconda Prompt (Miniconda3)* you just use your normal terminal.
+
+</details>
+
 ## Miniconda installation
 
 Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
@@ -16,6 +25,8 @@ Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
 ![image](https://user-images.githubusercontent.com/103992975/164034766-090fea4e-0ba4-41f7-8c17-e2758bc2d0f1.png)
 
 5. Open the *Anaconda Prompt (MiniConda3)* and type `conda --version` to ensure that conda is correctly installed and working.
+
+NOTE FOR MAC PEOPLE
 
 ![image](https://user-images.githubusercontent.com/103992975/164036729-aed04403-f819-4039-b9d6-e1a952ce26e9.png)
 
@@ -44,6 +55,20 @@ etc...
 This takes a few minutes usually so be patient...
 
 ## Test the environment
+
+<details>
+<summary>
+<strong>A note for mac users...</strong>
+</summary>
+
+Because of [this conda issue](https://github.com/conda/conda/issues/9392) you first need to do the following before doing steps 1 to 4:
+  1. Open a terminal window
+  2. Run these 2 commands: a) `conda activate base` followed by b) `conda deactivate`
+  ---
+
+</details>
+
+
 1. Open an *Anaconda Prompt (MiniConda3)* window and type the following command:
 ```commandline
 conda activate git_env_713
@@ -70,6 +95,8 @@ Your *Anaconda Prompt (MiniConda3)* window should look like this:
 4. Press enter and a new browser window should open which looks like this:
 
 ![image](https://user-images.githubusercontent.com/103992975/164040904-a2d241b6-c187-4c12-9df7-73f9d038c21b.png)
+
+Note that it isn't a train smash if you don't see that plot. The important thing is for the imports to run successfully, i.e. no errors when running the code snippet
 
 
 ***
