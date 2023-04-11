@@ -1,6 +1,6 @@
 <details>
 <summary>
-<strong>A note for mac users...</strong>
+<strong>NB! A note for mac users...</strong>
 </summary>
 
 Conda seems to work a bit differently on mac, so everywhere that I mention using the *Anaconda Prompt (Miniconda3)* you just use your normal terminal.
@@ -25,8 +25,6 @@ Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
 ![image](https://user-images.githubusercontent.com/103992975/164034766-090fea4e-0ba4-41f7-8c17-e2758bc2d0f1.png)
 
 5. Open the *Anaconda Prompt (MiniConda3)* and type `conda --version` to ensure that conda is correctly installed and working.
-
-NOTE FOR MAC PEOPLE
 
 ![image](https://user-images.githubusercontent.com/103992975/164036729-aed04403-f819-4039-b9d6-e1a952ce26e9.png)
 
